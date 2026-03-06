@@ -2,8 +2,8 @@
 * {
     box-sizing: border-box;
     margin: 0;
-    
-    padding: 0;
+    color: #cd4b62;
+    padding: -12px;
 }
 
 body {
@@ -17,7 +17,7 @@ body {
 header {
     padding: 40px;
     text-align: center;
-    background-color: #fff7aaaf;
+    background: linear-gradient(#ffe1b0, #ebbcb9);
     font-style: italic;
     font-weight: bold;
     font-size: 2rem;
@@ -31,19 +31,21 @@ height: 82px;
 /* Navigation */
 nav ul {
    margin-top: -74px;
+   padding: -12;
 }
 
 nav ul li a {
     text-decoration:underline;
     color: white;
     font-weight: bold;
-    padding: 5px 10px;
+    padding: 60px -12px;
     list-style:armenian ;
 }
 
 nav ul li a:hover {
     background-color: #d2b48c;
     border-radius: 2px;
+    padding: -12px;
 }
 
 /* Slogan */
@@ -119,8 +121,11 @@ nav ul li a:hover {
     }
 
     header {
-        font-size: 1.5rem;
-        padding: 20px;
+      font-size: 1.5rem;
+      padding: 20px;
+      border-radius: 58px;
+      border: -16px solid;
+  }
     }
 
     .perant {
